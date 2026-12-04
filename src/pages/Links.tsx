@@ -14,7 +14,7 @@ const links = [
   },
   {
     title: "",
-    url: "https://music.apple.com/us/album/prozac-nation/1893604579?i=1893604580",
+    url: "https://music.apple.com/us/album/down-single/6834416960",
     icon: <AppleMusicIcon size={42} />,
     color: "#d60017",
   },
@@ -89,7 +89,7 @@ const Links = () => {
         </div>
         <SpotifyEmbed />
 
-        <h3>Stream the new single now</h3>
+        <h3>Stream Down now</h3>
         <nav className={styles.linktreeNav}>
           {links.map((link, i) => (
             <a
