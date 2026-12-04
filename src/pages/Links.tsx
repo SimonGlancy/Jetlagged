@@ -9,7 +9,7 @@ import { Signup, useApiSideEffects } from "./Home";
 const links = [
   {
     title: "Spotify",
-    url: "https://open.spotify.com/album/4DQmARXsPM5KiDFGie6V60",
+    url: "https://open.spotify.com/album/7k6kzR7tukgKnTQnUvgHyS",
     icon: <SpotifyIcon size={32} />,
   },
   {
@@ -89,7 +89,7 @@ const Links = () => {
         </div>
         <SpotifyEmbed />
 
-        <h3>Steam Prozac Nation now</h3>
+        <h3>Stream the new single now</h3>
         <nav className={styles.linktreeNav}>
           {links.map((link, i) => (
             <a
